@@ -10,14 +10,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;pause=1400&amp;color=1E3A8A&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Full-Stack+Developer+%7C+Backend+Specialist;Backend+Engineering+%26+RESTful+APIs;POS%2C+Self-Service+Kiosk+%26+Payment+Integration;Linux+Server+Administration+%26+Deployment" alt="Rotating professional titles for Khim Hengnguon" />
 </picture>
 
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=Ngoun-gif&amp;label=Profile+Views&amp;color=1E3A8A&amp;style=for-the-badge" />
-  <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=Ngoun-gif&amp;label=Profile+Views&amp;color=0F2544&amp;style=for-the-badge" />
-  <img src="https://komarev.com/ghpvc/?username=Ngoun-gif&amp;label=Profile+Views&amp;color=0F2544&amp;style=for-the-badge" alt="GitHub profile views counter" />
-</picture>
-
 </div>
 
 ---
