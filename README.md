@@ -24,7 +24,7 @@
 
 ## About Me
 
-I am a **Full-Stack Developer** with practical experience as an **IT Executive** and in **software and website development**. My work focuses on **backend engineering, RESTful APIs, relational database design and management**, and **business system analysis** to translate operational workflows into structured, maintainable software.
+I am a **Full-Stack Developer** with practical experience in **web services and software applications**, focusing on **backend engineering, RESTful APIs, relational database design and management**, and **business system analysis** to translate operational workflows into structured, maintainable software.
 
 I build **web platforms, business applications, POS systems, and self-service kiosks**—including **payment gateway integration (Bakong KHQR and ABA)** and **hardware integration APIs for cash acceptors and cash recyclers** via **native `.dll` SDKs and command / COM triggers**. Alongside application development, I manage **Linux server administration, application deployment, and technical troubleshooting**, with a focus on **software architecture, enterprise applications, infrastructure, and automation**.
 
